@@ -1,0 +1,10 @@
+{
+  "name": "TP ai WK",
+  "description": "Enterprise-grade AI suite utilizing Gemini 3.1 Pro, 3.1 Flash, Veo 3.1, and Native Live APIs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
